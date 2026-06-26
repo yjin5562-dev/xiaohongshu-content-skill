@@ -1,0 +1,17 @@
+.env
+*.key
+*.pem
+*.csv
+*.xlsx
+*.db
+*.sqlite
+*.log
+*.png
+*.jpg
+*.jpeg
+*.mp4
+private/
+account-data/
+screenshots/
+exports/
+node_modules/
