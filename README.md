@@ -12,6 +12,7 @@ It provides topic selection, hook design, carousel structure, caption writing, p
 - Convert a workflow failure into a useful note.
 - Build a weekly content queue.
 - Review published posts without exposing private analytics.
+- Convert a batch of project records into topic pools, carousel packages, and asset checklists.
 
 ## Install
 
@@ -29,6 +30,10 @@ Use xiaohongshu-content-skill to turn this AI project progress note into 3 Xiaoh
 ## Not Public
 
 No real account backend data, private messages, customer data, screenshots, copyrighted viral copy, API keys, or platform credentials are included.
+
+## Batch Output
+
+When planning multiple posts, create a topic pool first, then one production package per selected topic. Each package should include title, cover line, carousel page plan, caption, tags, source notes, redaction notes, and a final asset checklist.
 
 ## Local Private Data
 
