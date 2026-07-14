@@ -14,3 +14,14 @@ Carousel:
 6. What to copy.
 
 Review field: track saves and comments, not just views.
+
+Performance recap:
+
+- Measurement window: 8 hours.
+- Usable signals: views, likes, saves, shares, comments.
+- Missing signals: exposure, click-through rate, follows, watch time.
+- Do not compare this directly with complete lifetime records.
+
+Next experiment:
+
+Keep the same format and visual style. Change only the first-line promise from a broad tool explanation to a specific user problem, then check exposure, views, saves, comments, and follows after 24 hours.

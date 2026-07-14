@@ -26,11 +26,30 @@
 - title
 - topic angle
 - source project
+- exposure
 - views
+- cover click-through rate
+- watch time or read depth
+- likes
 - saves
 - comments
+- shares
+- follows
+- missing metrics
 - lesson
 - next iteration
+
+## Performance Recap Workflow
+
+Use this when the user provides published-post results or wants to decide the next Xiaohongshu post.
+
+1. Normalize the measurement window: for example, 30 minutes, 8 hours, 24 hours, 7 days, or lifetime.
+2. Separate complete metrics from partial metrics. If exposure, click-through rate, follows, or watch time are missing, say so and avoid calculating derived conclusions from them.
+3. Compare like with like: do not combine a new post with missing exposure data into an older set that has complete exposure and click-through data.
+4. Identify the strongest reusable structure, not just the highest number. Good structures often combine a timely change, a user problem, a direct answer, and visible evidence.
+5. Identify one weak pattern or counterexample and explain what it suggests about the next test.
+6. Recommend one next variable to change while holding the rest steady.
+7. Output a short next-experiment brief with title direction, opening promise, format, evidence to include, and metrics to check after the next window.
 
 ## Batch Topic Pool Workflow
 

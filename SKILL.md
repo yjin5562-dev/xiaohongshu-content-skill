@@ -12,8 +12,10 @@ Use this skill to produce authentic Xiaohongshu content from real work, real pro
 1. Identify the source: real project, workflow, failure, case note, or learning log.
 2. Choose angle: problem, before/after, mistake, workflow, checklist, or story.
 3. Create title, hook, body, visual page plan, caption, and recap fields.
-4. Keep claims evidence-bounded.
-5. Read safety boundary for privacy, platform, medical, financial, or professional claims.
+4. If reviewing performance, separate exposure, views, click-through rate, saves, comments, shares, follows, and watch time. Do not mix missing metrics into complete-rate conclusions.
+5. Choose one iteration variable for the next post: topic angle, first-line promise, visual framing, format, or posting window.
+6. Keep claims evidence-bounded.
+7. Read safety boundary for privacy, platform, medical, financial, or professional claims.
 
 ## Outputs
 
@@ -23,9 +25,11 @@ Use this skill to produce authentic Xiaohongshu content from real work, real pro
 - Caption and hashtags.
 - Publishing checklist.
 - Review template.
+- Performance recap and next-experiment plan.
 
 ## Do Not
 
 - Do not copy viral posts.
 - Do not expose account backend data, private messages, client info, or unlicensed screenshots.
 - Do not invent performance metrics.
+- Do not treat partial early metrics as final account-level conclusions.

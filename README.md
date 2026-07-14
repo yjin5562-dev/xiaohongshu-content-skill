@@ -13,6 +13,7 @@ It provides topic selection, hook design, carousel structure, caption writing, p
 - Build a weekly content queue.
 - Review published posts without exposing private analytics.
 - Convert a batch of project records into topic pools, carousel packages, and asset checklists.
+- Turn anonymized post metrics into one next content experiment without overfitting.
 
 ## Install
 
@@ -34,6 +35,10 @@ No real account backend data, private messages, customer data, screenshots, copy
 ## Batch Output
 
 When planning multiple posts, create a topic pool first, then one production package per selected topic. Each package should include title, cover line, carousel page plan, caption, tags, source notes, redaction notes, and a final asset checklist.
+
+## Performance Review
+
+For performance review, use anonymized or aggregate metrics only. Keep incomplete early signals separate from complete post-level data, record missing fields explicitly, and recommend one next variable to test instead of changing title, visuals, topic, length, and posting time at once.
 
 ## Local Private Data
 
