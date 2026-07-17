@@ -14,6 +14,8 @@ It provides topic selection, hook design, carousel structure, caption writing, p
 - Review published posts without exposing private analytics.
 - Convert a batch of project records into topic pools, carousel packages, and asset checklists.
 - Turn anonymized post metrics into one next content experiment without overfitting.
+- Turn a real project evidence package into separate Xiaohongshu and short-video drafts while keeping proof states consistent.
+- Tell a customer-safe case story without exposing private chats, admin credentials, server details, or unfinished acceptance work.
 
 ## Install
 
@@ -39,6 +41,19 @@ When planning multiple posts, create a topic pool first, then one production pac
 ## Performance Review
 
 For performance review, use anonymized or aggregate metrics only. Keep incomplete early signals separate from complete post-level data, record missing fields explicitly, and recommend one next variable to test instead of changing title, visuals, topic, length, and posting time at once.
+
+## Evidence Packages
+
+For real-project content, build one shared evidence package before drafting platform-specific output. Keep the facts stable across formats:
+
+- source event
+- public-safe proof
+- redaction notes
+- verified states
+- unfinished states
+- claims that must not be made
+
+Then write Xiaohongshu for reading, saving, and step-by-step inspection. Write short-video copy around voice, time, scene changes, and proof moments. Do not reuse a carousel page order as a video script without restructuring it.
 
 ## Local Private Data
 

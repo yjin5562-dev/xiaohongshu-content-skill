@@ -81,3 +81,44 @@ For each selected topic, produce:
 - post-publication review fields
 
 Do not include raw local screenshots, account analytics, private file names, or generated image paths in public examples.
+
+## Cross-Platform Evidence Package
+
+Use this when one real project, test, or case will become both a Xiaohongshu carousel and a short-video script.
+
+1. Create a shared fact table before drafting.
+2. Mark each fact as public-safe, needs redaction, private-only, or unverified.
+3. Separate proof states:
+   - request or problem received
+   - artifact created
+   - local preview verified
+   - public URL reachable
+   - admin or operator flow reachable
+   - customer reviewed
+   - customer accepted
+   - payment or revenue received
+4. Keep the Xiaohongshu draft optimized for reading, saving, and checklist value.
+5. Keep the video draft optimized for voice, time, scene changes, and proof moments.
+6. Carry the same limitations and unfinished states into both formats.
+
+## Customer-Safe Case Story Workflow
+
+Use this when a post is based on a real customer, client, or external request.
+
+1. Replace identities with role-level descriptions.
+2. Convert private messages into summarized requirements.
+3. Use only public pages, redacted screenshots, or self-created diagrams as visual proof.
+4. Do not show admin pages after login, credentials, server panels, analytics, invoices, or private files.
+5. Do not claim delivery, final acceptance, or revenue unless each state has independent evidence.
+6. Add a "not yet done" line when training, signoff, DNS, backup, content confirmation, or payment is still pending.
+
+Case output fields:
+
+- public-safe title
+- one-sentence source event
+- usable proof
+- redactions required
+- allowed claims
+- forbidden claims
+- unfinished states
+- platform-specific draft notes

@@ -25,3 +25,11 @@ Performance recap:
 Next experiment:
 
 Keep the same format and visual style. Change only the first-line promise from a broad tool explanation to a specific user problem, then check exposure, views, saves, comments, and follows after 24 hours.
+
+Customer-safe case package:
+
+- Allowed claim: a public demo was built and the admin login page is reachable.
+- Forbidden claim: the customer has accepted final delivery or paid.
+- Redactions: private chats, names, avatars, credentials, server panels, and invoices.
+- Xiaohongshu angle: "A real request became a working website, but delivery is not the same as acceptance."
+- Short-video angle: open with the request, show redacted requirement blocks, show public pages, then close on the unfinished handoff checklist.
